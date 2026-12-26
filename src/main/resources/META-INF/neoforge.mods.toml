@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mixins]]
+config="nighthag.mixins.json"
+
+[[mods]]
+modId="nighthag"
+version="1.0.0"
+displayName="Night Hag"
+credits="Spoken lines made with Kokoro and Pocket TTS by Kyutai (CC BY 4.0)"
+logoFile="nighthag_logo.png"
+description='''
+Some nights morning does not come. If you cannot get out of bed, do not fight it.
+'''
+
+[[dependencies.nighthag]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.nighthag]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

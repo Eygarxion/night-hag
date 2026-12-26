@@ -1,0 +1,383 @@
+{
+  "whisper": {
+    "subtitle": "subtitles.nighthag.whisper",
+    "sounds": [
+      {
+        "name": "nighthag:whisper_1"
+      },
+      {
+        "name": "nighthag:whisper_2"
+      },
+      {
+        "name": "nighthag:whisper_3"
+      },
+      {
+        "name": "nighthag:whisper_4"
+      }
+    ]
+  },
+  "whisper_close": {
+    "subtitle": "subtitles.nighthag.whisper_close",
+    "sounds": [
+      {
+        "name": "nighthag:whisper_close_1"
+      },
+      {
+        "name": "nighthag:whisper_close_2"
+      },
+      {
+        "name": "nighthag:whisper_close_3"
+      },
+      {
+        "name": "nighthag:whisper_close_4"
+      }
+    ]
+  },
+  "breath": {
+    "subtitle": "subtitles.nighthag.breath",
+    "sounds": [
+      {
+        "name": "nighthag:breath_1"
+      },
+      {
+        "name": "nighthag:breath_2"
+      },
+      {
+        "name": "nighthag:breath_3"
+      }
+    ]
+  },
+  "heartbeat": {
+    "subtitle": "subtitles.nighthag.heartbeat",
+    "sounds": [
+      {
+        "name": "nighthag:heartbeat"
+      }
+    ]
+  },
+  "drone": {
+    "subtitle": "subtitles.nighthag.drone",
+    "sounds": [
+      {
+        "name": "nighthag:drone"
+      }
+    ]
+  },
+  "riser": {
+    "subtitle": "subtitles.nighthag.riser",
+    "sounds": [
+      {
+        "name": "nighthag:riser"
+      }
+    ]
+  },
+  "riser_face": {
+    "subtitle": "subtitles.nighthag.riser_face",
+    "sounds": [
+      {
+        "name": "nighthag:riser_face"
+      }
+    ]
+  },
+  "creak": {
+    "subtitle": "subtitles.nighthag.creak",
+    "sounds": [
+      {
+        "name": "nighthag:creak_1"
+      },
+      {
+        "name": "nighthag:creak_2"
+      },
+      {
+        "name": "nighthag:creak_3"
+      }
+    ]
+  },
+  "scratch": {
+    "subtitle": "subtitles.nighthag.scratch",
+    "sounds": [
+      {
+        "name": "nighthag:scratch_1"
+      },
+      {
+        "name": "nighthag:scratch_2"
+      }
+    ]
+  },
+  "taps": {
+    "subtitle": "subtitles.nighthag.taps",
+    "sounds": [
+      {
+        "name": "nighthag:taps_1"
+      },
+      {
+        "name": "nighthag:taps_2"
+      }
+    ]
+  },
+  "drag": {
+    "subtitle": "subtitles.nighthag.drag",
+    "sounds": [
+      {
+        "name": "nighthag:drag_1"
+      },
+      {
+        "name": "nighthag:drag_2"
+      }
+    ]
+  },
+  "grab": {
+    "subtitle": "subtitles.nighthag.grab",
+    "sounds": [
+      {
+        "name": "nighthag:grab"
+      }
+    ]
+  },
+  "muffled": {
+    "subtitle": "subtitles.nighthag.muffled",
+    "sounds": [
+      {
+        "name": "nighthag:muffled_1"
+      },
+      {
+        "name": "nighthag:muffled_2"
+      },
+      {
+        "name": "nighthag:muffled_3"
+      },
+      {
+        "name": "nighthag:muffled_4"
+      }
+    ]
+  },
+  "slap": {
+    "subtitle": "subtitles.nighthag.slap",
+    "sounds": [
+      {
+        "name": "nighthag:slap_1"
+      },
+      {
+        "name": "nighthag:slap_2"
+      },
+      {
+        "name": "nighthag:slap_3"
+      }
+    ]
+  },
+  "crack": {
+    "subtitle": "subtitles.nighthag.crack",
+    "sounds": [
+      {
+        "name": "nighthag:crack_1"
+      },
+      {
+        "name": "nighthag:crack_2"
+      },
+      {
+        "name": "nighthag:crack_3"
+      },
+      {
+        "name": "nighthag:crack_4"
+      }
+    ]
+  },
+  "rattle": {
+    "subtitle": "subtitles.nighthag.rattle",
+    "sounds": [
+      {
+        "name": "nighthag:rattle"
+      }
+    ]
+  },
+  "scream": {
+    "subtitle": "subtitles.nighthag.scream",
+    "sounds": [
+      {
+        "name": "nighthag:scream_1",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "nighthag:scream_2",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "scream_close": {
+    "subtitle": "subtitles.nighthag.scream_close",
+    "sounds": [
+      {
+        "name": "nighthag:scream_close_1"
+      },
+      {
+        "name": "nighthag:scream_close_2"
+      }
+    ]
+  },
+  "burst": {
+    "subtitle": "subtitles.nighthag.burst",
+    "sounds": [
+      {
+        "name": "nighthag:burst_1"
+      },
+      {
+        "name": "nighthag:burst_2"
+      }
+    ]
+  },
+  "roar": {
+    "subtitle": "subtitles.nighthag.roar",
+    "sounds": [
+      {
+        "name": "nighthag:roar_1",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "nighthag:roar_2",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "roar_close": {
+    "subtitle": "subtitles.nighthag.roar_close",
+    "sounds": [
+      {
+        "name": "nighthag:roar_close_1"
+      },
+      {
+        "name": "nighthag:roar_close_2"
+      }
+    ]
+  },
+  "throw": {
+    "subtitle": "subtitles.nighthag.throw",
+    "sounds": [
+      {
+        "name": "nighthag:throw"
+      }
+    ]
+  },
+  "thud": {
+    "subtitle": "subtitles.nighthag.thud",
+    "sounds": [
+      {
+        "name": "nighthag:thud_1"
+      },
+      {
+        "name": "nighthag:thud_2"
+      }
+    ]
+  },
+  "gasp": {
+    "subtitle": "subtitles.nighthag.gasp",
+    "sounds": [
+      {
+        "name": "nighthag:gasp"
+      }
+    ]
+  },
+  "step": {
+    "subtitle": "subtitles.nighthag.step",
+    "sounds": [
+      {
+        "name": "nighthag:step_1"
+      },
+      {
+        "name": "nighthag:step_2"
+      },
+      {
+        "name": "nighthag:step_3"
+      },
+      {
+        "name": "nighthag:step_4"
+      }
+    ]
+  },
+  "swipe": {
+    "subtitle": "subtitles.nighthag.swipe",
+    "sounds": [
+      {
+        "name": "nighthag:swipe_1"
+      },
+      {
+        "name": "nighthag:swipe_2"
+      },
+      {
+        "name": "nighthag:swipe_3"
+      }
+    ]
+  },
+  "laugh": {
+    "subtitle": "subtitles.nighthag.laugh",
+    "sounds": [
+      {
+        "name": "nighthag:laugh_1"
+      },
+      {
+        "name": "nighthag:laugh_2"
+      },
+      {
+        "name": "nighthag:laugh_3"
+      }
+    ]
+  },
+  "attack": {
+    "subtitle": "subtitles.nighthag.attack",
+    "sounds": [
+      {
+        "name": "nighthag:attack_1"
+      },
+      {
+        "name": "nighthag:attack_2"
+      },
+      {
+        "name": "nighthag:attack_3"
+      }
+    ]
+  },
+  "hurt": {
+    "subtitle": "subtitles.nighthag.hurt",
+    "sounds": [
+      {
+        "name": "nighthag:hurt_1"
+      },
+      {
+        "name": "nighthag:hurt_2"
+      },
+      {
+        "name": "nighthag:hurt_3"
+      }
+    ]
+  },
+  "death": {
+    "subtitle": "subtitles.nighthag.death",
+    "sounds": [
+      {
+        "name": "nighthag:death",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "vanish": {
+    "subtitle": "subtitles.nighthag.vanish",
+    "sounds": [
+      {
+        "name": "nighthag:vanish_1"
+      },
+      {
+        "name": "nighthag:vanish_2"
+      }
+    ]
+  },
+  "appear": {
+    "subtitle": "subtitles.nighthag.appear",
+    "sounds": [
+      {
+        "name": "nighthag:appear_1"
+      },
+      {
+        "name": "nighthag:appear_2"
+      }
+    ]
+  }
+}
