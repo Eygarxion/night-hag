@@ -55,7 +55,7 @@ public class HagEntity extends Monster {
     public static final byte EVENT_STRUGGLE = 72;
 
     private static final int WAIT_TICKS = 500;
-    // the clips in tools/bed_scene.py are this long
+    // as long as the clips
     private static final int REACH_TICKS = 100;
     private static final int EMERGE_TICKS = 88;
     private static final int OUT_OF_BED_TICK = 24;

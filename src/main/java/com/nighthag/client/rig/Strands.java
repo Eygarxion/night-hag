@@ -7,7 +7,7 @@ import org.joml.Matrix3f;
 import org.joml.Matrix4f;
 import org.joml.Vector3f;
 
-// Swings hair and cloth: chains of points hanging from the bones (verlet). Same steps as in tools/kit/native.c
+// Swings hair and cloth: chains of points hanging from the bones (verlet)
 public final class Strands {
 
     private static final float GRAVITY = 300 / 16F;

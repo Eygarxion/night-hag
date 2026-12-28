@@ -47,13 +47,11 @@ public final class BedSounds {
         if (hag.getState() != state) {
             state = hag.getState();
             ticks = 0;
-            enter(player);
+            enter();
         }
-        if (state == HagState.WAITING || state == HagState.HOLD) {
-            if (--nextWhisper <= 0) {
-                nextWhisper = 85 + player.getRandom().nextInt(50);
-                play(state == HagState.HOLD ? ModContent.WHISPER_CLOSE : ModContent.WHISPER, 1);
-            }
+        if ((state == HagState.WAITING || state == HagState.HOLD) && --nextWhisper <= 0) {
+            nextWhisper = 85 + player.getRandom().nextInt(50);
+            play(state == HagState.HOLD ? ModContent.WHISPER_CLOSE : ModContent.WHISPER, 1);
         }
         int beat = switch (state) {
             case REACH -> 26 - ticks / 10;
@@ -74,7 +72,7 @@ public final class BedSounds {
         };
     }
 
-    private static void enter(LocalPlayer player) {
+    private static void enter() {
         SoundInstance before = riser;
         riser = null;
         switch (state) {

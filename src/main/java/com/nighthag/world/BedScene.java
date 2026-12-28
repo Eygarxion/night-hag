@@ -6,7 +6,7 @@ import net.minecraft.util.Mth;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
 
-// Where she stands next to the bed. SIDE and FOOT (blocks from the pillow) must match tools/bed_scene.py
+// Where she stands next to the bed. SIDE and FOOT (blocks from the pillow) have to match the animations
 public record BedScene(BlockPos pillow, Direction foot, boolean mirrored) {
     public static final double SIDE = 1.05;
     public static final double FOOT = 0.95;

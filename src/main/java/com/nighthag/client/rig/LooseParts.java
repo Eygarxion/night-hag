@@ -7,7 +7,7 @@ import java.util.ArrayList;
 import java.util.List;
 import org.joml.Vector3f;
 
-// Which bones are hair or cloth, and what they must not pass through. Written by tools/build.py
+// Which bones are hair or cloth, and what they must not pass through
 public record LooseParts(List<Chain> chains, List<Capsule> body, List<Box> bed, float bedTurn) {
     private static final float PX = 1 / 16F;
 
