@@ -1,6 +1,8 @@
 {
   "entity.nighthag.night_hag": "Night Hag",
   "item.nighthag.night_hag_spawn_egg": "Night Hag Spawn Egg",
+  "item.nighthag.music_disc_lie_still": "Music Disc",
+  "jukebox_song.nighthag.lie_still": "Night Hag - Lie Still",
   "commands.nighthag.next": "The Night Hag comes the next time you go to bed",
   "commands.nighthag.none": "There is no Night Hag around you",
   "nighthag.configuration.title": "Night Hag Settings",

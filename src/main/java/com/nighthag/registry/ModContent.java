@@ -11,6 +11,7 @@ import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Rarity;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.common.DeferredSpawnEggItem;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
@@ -28,10 +29,8 @@ public final class ModContent {
     );
     private static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(NightHag.ID);
 
-    private static final ResourceKey<CreativeModeTab> SPAWN_EGGS = ResourceKey.create(
-        Registries.CREATIVE_MODE_TAB,
-        ResourceLocation.withDefaultNamespace("spawn_eggs")
-    );
+    private static final ResourceKey<CreativeModeTab> SPAWN_EGGS = tab("spawn_eggs");
+    private static final ResourceKey<CreativeModeTab> TOOLS = tab("tools_and_utilities");
 
     public static final Supplier<EntityType<HagEntity>> NIGHT_HAG = ENTITIES.register("night_hag", () ->
         EntityType.Builder.of(HagEntity::new, MobCategory.MONSTER)
@@ -44,6 +43,15 @@ public final class ModContent {
     );
     public static final Supplier<Item> SPAWN_EGG = ITEMS.register("night_hag_spawn_egg", () ->
         new DeferredSpawnEggItem(NIGHT_HAG, 0x9A9088, 0x17161A, new Item.Properties())
+    );
+    // data/nighthag/jukebox_song/lie_still.json
+    public static final Supplier<Item> MUSIC_DISC = ITEMS.register("music_disc_lie_still", () ->
+        new Item(
+            new Item.Properties()
+                .stacksTo(1)
+                .rarity(Rarity.RARE)
+                .jukeboxPlayable(ResourceKey.create(Registries.JUKEBOX_SONG, NightHag.id("lie_still")))
+        )
     );
 
     public static final Supplier<SoundEvent> WHISPER = sound("whisper");
@@ -78,6 +86,7 @@ public final class ModContent {
     public static final Supplier<SoundEvent> DEATH = sound("death");
     public static final Supplier<SoundEvent> VANISH = sound("vanish");
     public static final Supplier<SoundEvent> APPEAR = sound("appear");
+    public static final Supplier<SoundEvent> SONG = sound("music_disc.lie_still");
 
     private ModContent() {}
 
@@ -88,8 +97,14 @@ public final class ModContent {
         bus.addListener((BuildCreativeModeTabContentsEvent e) -> {
             if (e.getTabKey().equals(SPAWN_EGGS)) {
                 e.accept(SPAWN_EGG.get());
+            } else if (e.getTabKey().equals(TOOLS)) {
+                e.accept(MUSIC_DISC.get());
             }
         });
+    }
+
+    private static ResourceKey<CreativeModeTab> tab(String name) {
+        return ResourceKey.create(Registries.CREATIVE_MODE_TAB, ResourceLocation.withDefaultNamespace(name));
     }
 
     private static Supplier<SoundEvent> sound(String name) {

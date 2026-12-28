@@ -379,5 +379,13 @@
         "name": "nighthag:appear_2"
       }
     ]
+  },
+  "music_disc.lie_still": {
+    "sounds": [
+      {
+        "name": "nighthag:records/lie_still",
+        "stream": true
+      }
+    ]
   }
 }
